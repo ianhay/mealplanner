@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "metadata": {
-    "generated": "2026-11-18T03:24:45.705418",
-    "week_start": "2026-11-18",
-    "week_end": "2026-11-24",
+    "generated": "2026-11-25T04:53:37.454215",
+    "week_start": "2026-11-25",
+    "week_end": "2026-12-01",
     "coles_saleid": "66019",
     "coles_url": "https://www.coles.com.au/catalogues/view#view=list&saleId=66019&areaName=c-wa-met",
     "woolies_saleid": "66046",
     "woolies_url": "https://www.woolworths.com.au/shop/catalogue/view#view=list&saleId=66046&areaName=WA",
-    "note": "Priced 3 of 96 ingredients from this week's catalogue (3 by search, 0 by catalogue pool, 93 on bank baseline).",
-    "catalogue_start": "2026-11-18",
-    "catalogue_end": "2026-11-24",
-    "ingredients_matched": 3,
+    "note": "Priced 6 of 96 ingredients from this week's catalogue (6 by search, 0 by catalogue pool, 90 on bank baseline).",
+    "catalogue_start": "2026-11-25",
+    "catalogue_end": "2026-12-01",
+    "ingredients_matched": 6,
     "ingredients_total": 96,
     "recipes_on_special": 1,
-    "total_possible_saving": 6.53
+    "total_possible_saving": 37.5
   },
   "ingredients": {
     "whole_chicken": {
@@ -2141,14 +2141,14 @@
           "unit": "pack",
           "role": "pantry",
           "note": "lasts weeks",
-          "now": 7.5,
-          "was": 12.0,
-          "flag": "live",
+          "now": 4.5,
+          "was": null,
+          "flag": "est",
           "by_store": {
             "c": {
-              "now": 7.5,
-              "was": 12.0,
-              "flag": "live"
+              "now": 4.5,
+              "was": null,
+              "flag": "est"
             },
             "w": {
               "now": 4.5,
@@ -2227,10 +2227,10 @@
           }
         }
       ],
-      "cost": 21.9,
-      "cost_per_serve": 10.95,
-      "saving": 4.5,
-      "saving_pct": 17.0,
+      "cost": 18.9,
+      "cost_per_serve": 9.45,
+      "saving": 0.0,
+      "saving_pct": 0.0,
       "hero_on_special": false
     },
     {
@@ -2810,14 +2810,14 @@
           "unit": "pack",
           "role": "scales",
           "note": null,
-          "now": 0.0,
-          "was": null,
-          "flag": "est",
+          "now": 52.0,
+          "was": 60.0,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 0.0,
-              "was": null,
-              "flag": "est"
+              "now": 52.0,
+              "was": 60.0,
+              "flag": "live"
             },
             "w": {
               "now": 0.0,
@@ -2873,10 +2873,10 @@
           }
         }
       ],
-      "cost": 10.3,
-      "cost_per_serve": 5.15,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 62.3,
+      "cost_per_serve": 31.15,
+      "saving": 8.0,
+      "saving_pct": 11.4,
       "hero_on_special": false
     },
     {
@@ -3472,14 +3472,14 @@
           "unit": "pack",
           "role": "scales",
           "note": "pantry check",
-          "now": 0.0,
-          "was": null,
-          "flag": "est",
+          "now": 52.0,
+          "was": 60.0,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 0.0,
-              "was": null,
-              "flag": "est"
+              "now": 52.0,
+              "was": 60.0,
+              "flag": "live"
             },
             "w": {
               "now": 0.0,
@@ -3489,10 +3489,10 @@
           }
         }
       ],
-      "cost": 16.2,
-      "cost_per_serve": 8.1,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 68.2,
+      "cost_per_serve": 34.1,
+      "saving": 8.0,
+      "saving_pct": 10.5,
       "hero_on_special": false
     },
     {
@@ -5595,13 +5595,13 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 2.25,
-          "was": 3.6,
+          "now": 13.8,
+          "was": 15.6,
           "flag": "live",
           "by_store": {
             "c": {
-              "now": 2.25,
-              "was": 3.6,
+              "now": 13.8,
+              "was": 15.6,
               "flag": "live"
             },
             "w": {
@@ -5658,10 +5658,10 @@
           }
         }
       ],
-      "cost": 17.55,
-      "cost_per_serve": 8.78,
-      "saving": 1.35,
-      "saving_pct": 7.1,
+      "cost": 29.1,
+      "cost_per_serve": 14.55,
+      "saving": 1.8,
+      "saving_pct": 5.8,
       "hero_on_special": false
     },
     {
@@ -6122,14 +6122,14 @@
           "unit": "pack",
           "role": "pantry",
           "note": null,
-          "now": 0.0,
-          "was": null,
-          "flag": "est",
+          "now": 47.0,
+          "was": 55.0,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 0.0,
-              "was": null,
-              "flag": "est"
+              "now": 47.0,
+              "was": 55.0,
+              "flag": "live"
             },
             "w": {
               "now": 0.0,
@@ -6185,10 +6185,10 @@
           }
         }
       ],
-      "cost": 7.2,
-      "cost_per_serve": 3.6,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 54.2,
+      "cost_per_serve": 27.1,
+      "saving": 8.0,
+      "saving_pct": 12.9,
       "hero_on_special": false
     },
     {
@@ -6532,13 +6532,13 @@
           "unit": "kg",
           "role": "hero",
           "note": null,
-          "now": 1.12,
-          "was": 1.8,
+          "now": 6.9,
+          "was": 7.8,
           "flag": "live",
           "by_store": {
             "c": {
-              "now": 1.12,
-              "was": 1.8,
+              "now": 6.9,
+              "was": 7.8,
               "flag": "live"
             },
             "w": {
@@ -6618,10 +6618,10 @@
           }
         }
       ],
-      "cost": 4.12,
-      "cost_per_serve": 2.06,
-      "saving": 0.68,
-      "saving_pct": 14.2,
+      "cost": 9.9,
+      "cost_per_serve": 4.95,
+      "saving": 0.9,
+      "saving_pct": 8.3,
       "hero_on_special": true
     },
     {
@@ -7204,14 +7204,14 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 3.5,
-          "was": null,
-          "flag": "est",
+          "now": 4.4,
+          "was": 5.2,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 3.5,
-              "was": null,
-              "flag": "est"
+              "now": 4.4,
+              "was": 5.2,
+              "flag": "live"
             },
             "w": {
               "now": 3.5,
@@ -7267,10 +7267,10 @@
           }
         }
       ],
-      "cost": 17.0,
-      "cost_per_serve": 8.5,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 17.9,
+      "cost_per_serve": 8.95,
+      "saving": 0.8,
+      "saving_pct": 4.3,
       "hero_on_special": false
     },
     {
@@ -7351,14 +7351,14 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 4.0,
-          "was": null,
-          "flag": "est",
+          "now": 11.75,
+          "was": 13.75,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 4.0,
-              "was": null,
-              "flag": "est"
+              "now": 11.75,
+              "was": 13.75,
+              "flag": "live"
             },
             "w": {
               "now": 4.0,
@@ -7391,10 +7391,10 @@
           }
         }
       ],
-      "cost": 22.0,
-      "cost_per_serve": 11.0,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 29.75,
+      "cost_per_serve": 14.88,
+      "saving": 2.0,
+      "saving_pct": 6.3,
       "hero_on_special": false
     },
     {
@@ -7767,14 +7767,14 @@
           "unit": "pack",
           "role": "scales",
           "note": null,
-          "now": 0.0,
-          "was": null,
-          "flag": "est",
+          "now": 52.0,
+          "was": 60.0,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 0.0,
-              "was": null,
-              "flag": "est"
+              "now": 52.0,
+              "was": 60.0,
+              "flag": "live"
             },
             "w": {
               "now": 0.0,
@@ -7853,10 +7853,10 @@
           }
         }
       ],
-      "cost": 11.8,
-      "cost_per_serve": 5.9,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 63.8,
+      "cost_per_serve": 31.9,
+      "saving": 8.0,
+      "saving_pct": 11.1,
       "hero_on_special": false
     }
   ]
