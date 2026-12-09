@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "metadata": {
-    "generated": "2026-12-02T17:21:33.588665",
-    "week_start": "2026-12-02",
-    "week_end": "2026-12-08",
+    "generated": "2026-12-09T06:30:19.340060",
+    "week_start": "2026-12-09",
+    "week_end": "2026-12-15",
     "coles_saleid": "66019",
     "coles_url": "https://www.coles.com.au/catalogues/view#view=list&saleId=66019&areaName=c-wa-met",
     "woolies_saleid": "66046",
     "woolies_url": "https://www.woolworths.com.au/shop/catalogue/view#view=list&saleId=66046&areaName=WA",
-    "note": "Priced 2 of 96 ingredients from this week's catalogue (2 by search, 0 by catalogue pool, 94 on bank baseline).",
-    "catalogue_start": "2026-12-02",
-    "catalogue_end": "2026-12-08",
-    "ingredients_matched": 2,
+    "note": "Priced 4 of 96 ingredients from this week's catalogue (4 by search, 0 by catalogue pool, 92 on bank baseline).",
+    "catalogue_start": "2026-12-09",
+    "catalogue_end": "2026-12-15",
+    "ingredients_matched": 4,
     "ingredients_total": 96,
-    "recipes_on_special": 0,
-    "total_possible_saving": 10.0
+    "recipes_on_special": 1,
+    "total_possible_saving": 6.15
   },
   "ingredients": {
     "whole_chicken": {
@@ -5595,14 +5595,14 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 4.0,
-          "was": null,
-          "flag": "est",
+          "now": 14.7,
+          "was": 16.8,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 4.0,
-              "was": null,
-              "flag": "est"
+              "now": 14.7,
+              "was": 16.8,
+              "flag": "live"
             },
             "w": {
               "now": 4.0,
@@ -5658,10 +5658,10 @@
           }
         }
       ],
-      "cost": 19.3,
-      "cost_per_serve": 9.65,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 30.0,
+      "cost_per_serve": 15.0,
+      "saving": 2.1,
+      "saving_pct": 6.5,
       "hero_on_special": false
     },
     {
@@ -6122,14 +6122,14 @@
           "unit": "pack",
           "role": "pantry",
           "note": null,
-          "now": 47.0,
-          "was": 55.0,
-          "flag": "live",
+          "now": 0.0,
+          "was": null,
+          "flag": "est",
           "by_store": {
             "c": {
-              "now": 47.0,
-              "was": 55.0,
-              "flag": "live"
+              "now": 0.0,
+              "was": null,
+              "flag": "est"
             },
             "w": {
               "now": 0.0,
@@ -6185,10 +6185,10 @@
           }
         }
       ],
-      "cost": 54.2,
-      "cost_per_serve": 27.1,
-      "saving": 8.0,
-      "saving_pct": 12.9,
+      "cost": 7.2,
+      "cost_per_serve": 3.6,
+      "saving": 0.0,
+      "saving_pct": 0.0,
       "hero_on_special": false
     },
     {
@@ -6323,14 +6323,14 @@
           "unit": "L",
           "role": "scales",
           "note": "rest \u2192 breakfasts",
-          "now": 3.2,
-          "was": null,
-          "flag": "est",
+          "now": 7.8,
+          "was": 10.0,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 3.2,
-              "was": null,
-              "flag": "est"
+              "now": 7.8,
+              "was": 10.0,
+              "flag": "live"
             },
             "w": {
               "now": 3.2,
@@ -6340,10 +6340,10 @@
           }
         }
       ],
-      "cost": 13.9,
-      "cost_per_serve": 6.95,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 18.5,
+      "cost_per_serve": 9.25,
+      "saving": 2.2,
+      "saving_pct": 10.6,
       "hero_on_special": false
     },
     {
@@ -6532,14 +6532,14 @@
           "unit": "kg",
           "role": "hero",
           "note": null,
-          "now": 0.0,
-          "was": null,
-          "flag": "est",
+          "now": 7.35,
+          "was": 8.4,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 0.0,
-              "was": null,
-              "flag": "est"
+              "now": 7.35,
+              "was": 8.4,
+              "flag": "live"
             },
             "w": {
               "now": 0.0,
@@ -6618,11 +6618,11 @@
           }
         }
       ],
-      "cost": 3.0,
-      "cost_per_serve": 1.5,
-      "saving": 0.0,
-      "saving_pct": 0.0,
-      "hero_on_special": false
+      "cost": 10.35,
+      "cost_per_serve": 5.18,
+      "saving": 1.05,
+      "saving_pct": 9.2,
+      "hero_on_special": true
     },
     {
       "id": "honey-soy-chicken-potatoes",
@@ -7204,14 +7204,14 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 3.5,
-          "was": null,
-          "flag": "est",
+          "now": 4.4,
+          "was": 5.2,
+          "flag": "live",
           "by_store": {
             "c": {
-              "now": 3.5,
-              "was": null,
-              "flag": "est"
+              "now": 4.4,
+              "was": 5.2,
+              "flag": "live"
             },
             "w": {
               "now": 3.5,
@@ -7267,10 +7267,10 @@
           }
         }
       ],
-      "cost": 17.0,
-      "cost_per_serve": 8.5,
-      "saving": 0.0,
-      "saving_pct": 0.0,
+      "cost": 17.9,
+      "cost_per_serve": 8.95,
+      "saving": 0.8,
+      "saving_pct": 4.3,
       "hero_on_special": false
     },
     {
@@ -7351,14 +7351,14 @@
           "unit": "L",
           "role": "scales",
           "note": null,
-          "now": 11.75,
-          "was": 13.75,
-          "flag": "live",
+          "now": 4.0,
+          "was": null,
+          "flag": "est",
           "by_store": {
             "c": {
-              "now": 11.75,
-              "was": 13.75,
-              "flag": "live"
+              "now": 4.0,
+              "was": null,
+              "flag": "est"
             },
             "w": {
               "now": 4.0,
@@ -7391,10 +7391,10 @@
           }
         }
       ],
-      "cost": 29.75,
-      "cost_per_serve": 14.88,
-      "saving": 2.0,
-      "saving_pct": 6.3,
+      "cost": 22.0,
+      "cost_per_serve": 11.0,
+      "saving": 0.0,
+      "saving_pct": 0.0,
       "hero_on_special": false
     },
     {
